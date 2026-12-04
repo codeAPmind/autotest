@@ -1,0 +1,11 @@
+{
+  "airtest_ide": "D:\\Downloads\\AirtestIDE-win-1.2.17\\AirtestIDE\\AirtestIDE.exe",
+  "device_uri": "Windows:///?title_re=CrealityScan.*",
+  "poco_host": "127.0.0.1",
+  "poco_port": 5001,
+  "log_dir": "",
+  "app_log_name": "app.log",
+  "scan_log_name": "scan_log",
+  "error_keyword": "error",
+  "case_timeout_sec": 600
+}

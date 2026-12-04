@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local machine paths and the filled log directory
+config/user.json
+
+# Generated run reports and screenshots
+reports/
+
+# Airtest run logs
+**/log/
+*.log
